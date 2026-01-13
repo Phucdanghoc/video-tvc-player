@@ -1,7 +1,28 @@
 {
   "name": "video-player-tvc",
-  "private": true,
-  "version": "0.0.0",
+  "version": "0.1.0",
+  "description": "A gapless video player with double buffering for seamless video transitions. Optimized for 4K portrait videos with fullscreen support.",
+  "keywords": [
+    "video",
+    "player",
+    "gapless",
+    "playlist",
+    "4k",
+    "fullscreen",
+    "tvc",
+    "double-buffering",
+    "seamless-playback"
+  ],
+  "author": "Your Name <your.email@example.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Phucdanghoc/video-tvc-player.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Phucdanghoc/video-tvc-player/issues"
+  },
+  "homepage": "https://github.com/Phucdanghoc/video-tvc-player#readme",
   "type": "module",
   "main": "./dist/video-player-tvc.umd.js",
   "module": "./dist/video-player-tvc.es.js",
@@ -14,12 +35,15 @@
     }
   },
   "files": [
-    "dist"
+    "dist",
+    "README.md",
+    "LICENSE"
   ],
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
     "preview": "vite preview",
+    "prepublishOnly": "npm run build",
     "release": "standard-version",
     "release:minor": "standard-version --release-as minor",
     "release:major": "standard-version --release-as major",
