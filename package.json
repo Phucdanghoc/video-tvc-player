@@ -1,7 +1,7 @@
 {
   "name": "video-player-tvc",
   "private": true,
-  "version": "0.0.2",
+  "version": "0.0.0",
   "type": "module",
   "main": "./dist/video-player-tvc.umd.js",
   "module": "./dist/video-player-tvc.es.js",
